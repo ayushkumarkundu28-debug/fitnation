@@ -1,0 +1,6 @@
+{
+  "name": "Fitnation Unisex Gym",
+  "description": "Train with purpose at Fitnation Unisex Gym in Chutia, Ranchi. Explore strength and fitness programs, listed session timings, and enquire about memberships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

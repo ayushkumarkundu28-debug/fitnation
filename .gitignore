@@ -1,0 +1,26 @@
+# Dependencies & build output
+node_modules/
+build/
+dist/
+coverage/
+
+# Environment variables & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Platform & editor artifacts
+.aistudio/
+.idx/
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
